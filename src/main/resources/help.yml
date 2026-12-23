@@ -1,0 +1,13 @@
+title: "<aqua>Yardım Menüsü</aqua>"
+close-button: "<gray>Kapat</gray>"
+lines:
+  - "<aqua>Temel Komutlar</aqua>"
+  - "<white>/menu</white> <gray>- Ana TudySMP menüsünü açar</gray>"
+  - "<white>/evler</white> <gray>- Evler menüsünü açar (/evayarla, /evsil)</gray>"
+  - "<white>/arkadas</white> <gray>- Arkadaşlar menüsünü açar</gray>"
+  - "<white>/tpa <oyuncu></white> <gray>- Işınlanma isteği gönderir</gray>"
+  - "<white>/para</white> <gray>- Bakiyeni gösterir (/pay ile para gönder)</gray>"
+  - "<white>/shard</white> <gray>- Shard miktarını gör (/shardshop ile harca)</gray>"
+  - "<white>/siralama</white> <gray>- Liderlik tablolarını açar (/baltop)</gray>"
+  - "<white>/nv</white> <gray>- Sınırsız gece görüşünü açar/kapatır</gray>"
+  - "<white>/worth</white> <gray>- Elindeki eşyanın değerini gösterir</gray>"

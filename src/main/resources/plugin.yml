@@ -1,0 +1,34 @@
+name: TudyMenus
+version: '${version}'
+main: com.tudysmp.tudymenus.TudyMenusPlugin
+api-version: '26.4.1'
+description: Kurallar, Yardım, Discord, VIP Rütbeler ve Mağaza diyalog menüleri eklentisi.
+authors:
+  - TudySMP
+commands:
+  rules:
+    description: Sunucu kurallarını gösterir.
+    aliases: [kurallar]
+    usage: /rules
+  help:
+    description: Sunucu ve oynanış yardım menüsünü açar.
+    aliases: [yardim, yardım]
+    usage: /help
+  discord:
+    description: Discord sunucu bağlantısını gösterir.
+    usage: /discord
+  ranks:
+    description: VIP rütbe özelliklerini ve mağaza bağlantısını gösterir.
+    aliases: [vip, vipbilgi, rutbe]
+    usage: /ranks
+  website:
+    description: TudySMP mağaza ve web sitesi bağlantısını açar.
+    aliases: [magaza, store]
+    usage: /website
+  tudymenus:
+    description: TudyMenus yönetim komutu.
+    usage: /tudymenus reload
+permissions:
+  tudymenus.admin:
+    description: TudyMenus reload yetkisi.
+    default: op

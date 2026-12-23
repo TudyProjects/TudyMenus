@@ -1,0 +1,6 @@
+# TudyMenus Yapılandırması
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyMenus"

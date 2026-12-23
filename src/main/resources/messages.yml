@@ -1,0 +1,15 @@
+# TudyMenus Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>Bu komut sadece oyuncular tarafından kullanılabilir.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyMenus tüm menü dosyaları yenilendi.</gray>"
