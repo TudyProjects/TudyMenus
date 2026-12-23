@@ -4,7 +4,7 @@ main: com.tudysmp.tudymenus.TudyMenusPlugin
 api-version: '26.4.1'
 description: Kurallar, Yardım, Discord, VIP Rütbeler ve Mağaza diyalog menüleri eklentisi.
 authors:
-  - TudySMP
+  - tudy314
 commands:
   rules:
     description: Sunucu kurallarını gösterir.
