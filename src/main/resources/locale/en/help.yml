@@ -1,0 +1,13 @@
+title: "<aqua>ʜᴇʟᴘ ᴍᴇɴᴜ</aqua>"
+close-button: "<gray>Close</gray>"
+lines:
+  - "<aqua>Essential Commands</aqua>"
+  - "<white>/menu</white> <gray>- Opens the main TudySMP menu</gray>"
+  - "<white>/homes</white> <gray>- Opens the Homes menu (/sethome, /delhome)</gray>"
+  - "<white>/friends</white> <gray>- Opens the Friends menu</gray>"
+  - "<white>/tpa <player></white> <gray>- Sends a teleport request</gray>"
+  - "<white>/bal</white> <gray>- Shows your balance (/pay to send money)</gray>"
+  - "<white>/shard</white> <gray>- Shows your shards (/shardshop to spend)</gray>"
+  - "<white>/leaderboard</white> <gray>- Opens server leaderboards (/baltop)</gray>"
+  - "<white>/nv</white> <gray>- Toggles unlimited night vision</gray>"
+  - "<white>/worth</white> <gray>- Shows the value of the item in your hand</gray>"

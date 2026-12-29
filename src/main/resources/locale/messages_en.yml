@@ -1,0 +1,15 @@
+# TudyMenus Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>This command can only be used by players.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyMenus configuration and menus reloaded.</gray>"

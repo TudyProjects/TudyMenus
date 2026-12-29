@@ -1,4 +1,7 @@
 # TudyMenus Yapılandırması
+# Language: en (English) | tr (Türkçe)
+locale: en
+
 # Otomatik Güncelleme (GitHub Releases)
 auto-update: false
 update-checker:

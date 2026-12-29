@@ -65,13 +65,28 @@ getComponentLogger().info(Component.text("TudyMenus başarıyla yüklendi!", Nam
 
     public void reloadMenus() {
         menus.clear();
+        String locale = getConfig().getString("locale", "en").trim().toLowerCase(Locale.ROOT);
         for (String key : MENU_KEYS) {
-            String fileName = key + ".yml";
-            Path path = getDataPath().resolve(fileName);
+            ensureMenuLocaleFile("en", key);
+            ensureMenuLocaleFile("tr", key);
+            Path path = getDataPath().resolve("locale").resolve(locale).resolve(key + ".yml");
             if (!Files.isRegularFile(path)) {
-                saveResource(fileName, false);
+                path = getDataPath().resolve("locale").resolve("en").resolve(key + ".yml");
             }
             menus.put(key, YamlConfiguration.loadConfiguration(path.toFile()));
+        }
+    }
+
+    private void ensureMenuLocaleFile(String lang, String key) {
+        String resource = "locale/" + lang + "/" + key + ".yml";
+        Path path = getDataPath().resolve("locale").resolve(lang).resolve(key + ".yml");
+        if (!Files.isRegularFile(path)) {
+            try {
+                if (getResource(resource) != null) {
+                    saveResource(resource, false);
+                }
+            } catch (IllegalArgumentException ignored) {
+            }
         }
     }
 
